@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>リバーシ / Reversi</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+    <header class="app-header">
+        <h1>リバーシ / Reversi</h1>
+    </header>
+
+    <main class="game-layout">
+        <section class="board-area">
+            <div id="board" class="board" role="grid" aria-label="Reversi board"></div>
+        </section>
+
+        <aside class="side-panel">
+            <div class="panel-section scoreboard">
+                <div class="score-item black-score">
+                    <span class="disc-icon disc-black" aria-hidden="true"></span>
+                    <span class="score-label">Black</span>
+                    <span id="blackScore" class="score-value">2</span>
+                </div>
+                <div class="score-item white-score">
+                    <span class="disc-icon disc-white" aria-hidden="true"></span>
+                    <span class="score-label">White</span>
+                    <span id="whiteScore" class="score-value">2</span>
+                </div>
+            </div>
+
+            <div class="panel-section turn-indicator">
+                <p id="turnMessage" class="turn-message">Black's turn (You)</p>
+            </div>
+
+            <div class="panel-section difficulty-section">
+                <label for="difficultySelect" class="panel-label">Difficulty</label>
+                <select id="difficultySelect" class="difficulty-select">
+                    <option value="easy">Easy</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+            <div class="panel-section">
+                <button id="restartButton" class="restart-button" type="button">Restart Game</button>
+            </div>
+
+            <div class="panel-section status-section">
+                <p id="statusMessage" class="status-message" aria-live="polite"></p>
+            </div>
+        </aside>
+    </main>
+</div>
+
+<script src="game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
