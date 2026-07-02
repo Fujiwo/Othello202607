@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reversi Tests</title>
+<style>
+    body {
+        font-family: "Segoe UI", Consolas, monospace;
+        margin: 24px;
+        background: #f7f8fa;
+        color: #1f2933;
+    }
+    h1 {
+        font-size: 1.4rem;
+    }
+    #summary {
+        font-weight: bold;
+        margin-bottom: 16px;
+        padding: 10px;
+        border-radius: 6px;
+    }
+    #summary.all-pass {
+        background: #dcfce7;
+        color: #166534;
+    }
+    #summary.has-fail {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+    ul#results {
+        list-style: none;
+        padding: 0;
+    }
+    li {
+        padding: 8px 10px;
+        border-bottom: 1px solid #e5e7eb;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .status {
+        font-weight: bold;
+        padding: 2px 10px;
+        border-radius: 4px;
+    }
+    .PASS {
+        color: #166534;
+        background: #dcfce7;
+    }
+    .FAIL {
+        color: #991b1b;
+        background: #fee2e2;
+    }
+    .error-detail {
+        display: block;
+        font-size: 0.85rem;
+        color: #991b1b;
+        margin-top: 4px;
+    }
+</style>
+</head>
+<body>
+<h1>Reversi Game &mdash; Test Suite</h1>
+<div id="summary"></div>
+<ul id="results"></ul>
+
+<script src="../game.js"></script>
+<script src="tests.js"></script>
+</body>
+</html>
